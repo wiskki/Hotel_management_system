@@ -1,0 +1,92 @@
+[
+    {
+        "room_number": "101",
+        "type": "单人间",
+        "price": 200,
+        "status": "已预定",
+        "CheckIn": false,
+        "customer_Name": "s",
+        "customerPhone": "123456",
+        "bookDays": "3"
+    },
+    {
+        "room_number": "102",
+        "type": "单人间",
+        "price": 200,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "103",
+        "type": "单人间",
+        "price": 200,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "201",
+        "type": "豪华间",
+        "price": 500,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "202",
+        "type": "豪华间",
+        "price": 500,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "203",
+        "type": "豪华间",
+        "price": 500,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "301",
+        "type": "至尊豪华间",
+        "price": 800,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "302",
+        "type": "至尊豪华间",
+        "price": 800,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    },
+    {
+        "room_number": "303",
+        "type": "至尊豪华间",
+        "price": 800,
+        "status": "可用",
+        "CheckIn": false,
+        "customer_Name": null,
+        "customerPhone": "",
+        "bookDays": ""
+    }
+]
